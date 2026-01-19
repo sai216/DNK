@@ -1,0 +1,10 @@
+
+{
+  "name": "DNK GlamEvents | Luxury Floral & Event Design",
+  "description": "Premier floral boutique and event planning in Washington DC, MD, and VA. Specializing in luxury weddings, corporate events, and artisan floral arrangements with same-day delivery.",
+  "keywords": "florist DC, event planning Maryland, luxury weddings Virginia, flower delivery, wedding decor, corporate floral services",
+  "requestFramePermissions": [
+    "camera",
+    "microphone"
+  ]
+}
